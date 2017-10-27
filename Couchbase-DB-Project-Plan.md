@@ -8,7 +8,7 @@ Welcome to the oxCore wiki!
 
 2. oxCouchbase will use ox-couchbase.json for its configurations
 3. oxFilter will check externalized setting of database to use. And then initiate the support for selected persistence provider that is LDAP or Couchbase.
-4. To implement support for givin options to use different persistence backend during installation need to extract common set of operational methods into interface. This inteface should also extend javax.persistence.EntityManager interface.
+4. To implement support for given options to use different persistence backend during installation need to extract common set of operational methods into interface. This interface should also extend javax.persistence.EntityManager interface.
 5. Initialize the required persistence provider implementation using CDI Producer class PersistenceProviderFactory.
 6. Need to implement that interface for both LDAP and Couchbase.
 7. In the oxauth library we will get instance of desired Persistence Provider from oxfilter
