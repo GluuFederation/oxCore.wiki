@@ -41,3 +41,14 @@ select * from gluu where ( ( “top” AND “oxAuthToken” IN objectClass ) AN
 ```
 
    Q: Is it can help to reduce query time from 0.026 to at least to 0.007 ?
+
+6. Why Couchbase execute same query with not consistent execution time? We ran some queries in `/query/workbench` GUI and execution time was 5 ms - 20 ms.
+
+7. Indexes. In LDAP we use minimum number of indexes because it's CPU havy process to maintains them. Are there no such limitations in Couchbase?
+
+8. In GUI client we allow admin to find user by partial key:
+```
+SELECT gluu_doc.*, dn FROM `gluu_user` AS gluu_doc WHERE META().id LIKE "people%" AND ( ( "top" IN objectClass AND "gluuPerson" IN objectClass ) AND ( uid LIKE "%admin%" OR mail LIKE "%admin%" OR displayName LIKE "%admin%" OR iname LIKE "%admin%" OR oxPPID LIKE "%admin%" OR inum LIKE "%admin%" ) ) ORDER BY displayName
+```
+This query is very slow.
+How we can 
