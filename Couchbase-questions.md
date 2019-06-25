@@ -51,4 +51,14 @@ select * from gluu where ( ( “top” AND “oxAuthToken” IN objectClass ) AN
 SELECT gluu_doc.*, dn FROM `gluu_user` AS gluu_doc WHERE META().id LIKE "people%" AND ( ( "top" IN objectClass AND "gluuPerson" IN objectClass ) AND ( uid LIKE "%admin%" OR mail LIKE "%admin%" OR displayName LIKE "%admin%" OR iname LIKE "%admin%" OR oxPPID LIKE "%admin%" OR inum LIKE "%admin%" ) ) ORDER BY displayName
 ```
 This query is very slow.
-How we can 
+How we can improve it?
+
+9. Is the order of statements in N1QL has matter? Are these 2 queries requires same time for execution?
+a)
+```
+select * from gluu where ( ( “top” IN objectClass AND “oxAuthToken” IN objectClass ) AND oxAuthTokenCode = “xyz”)
+```
+b)
+```
+select * from gluu where ( (oxAuthTokenCode = “xyz”) AND ( “top” IN objectClass AND “oxAuthToken” IN objectClass ) )
+```
