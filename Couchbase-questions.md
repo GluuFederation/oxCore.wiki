@@ -62,3 +62,13 @@ b)
 ```
 select * from gluu where ( (oxAuthTokenCode = “xyz”) AND ( “top” IN objectClass AND “oxAuthToken” IN objectClass ) )
 ```
+
+10. We can't find a way to index simple arrays. All examples are arrays of objects. We have such arrays:
+```
+"objectClass": ["top", "gluuPerson", "gluuCustomPerson"]
+```
+We need to search:
+```
+select * from gluu where ( (oxAuthTokenCode = “xyz”) AND ( “top” IN objectClass AND “oxAuthToken” IN objectClass ) )
+```
+Since we have no index for arrays of `objectClass`, query execution time is long.
