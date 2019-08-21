@@ -22,6 +22,8 @@ We use `_` as marker since luckily it's not used in current schema:
   Example `oxAuthSubjectType` -> `subject_t`
 - `User` -> `_u` \
   Example `oxAuthUserId` -> `_uId`, `oxAuthUserDN` -> `_uDN`
+- `Default` -> `_d` \
+  Example : `oxAuthDefaultAcrValues` -> `_dAcrValues`
 
 ### Shortcuts without markers
 - `Request` -> `Req`
@@ -36,5 +38,7 @@ We use `_` as marker since luckily it's not used in current schema:
   Example: `oxAuthUserInfoEncryptedResponseAlg` -> `_uInfoEncrRespAlg`
 - `ExpirationDate` -> `Exp` \
   Example: `oxLinkExpirationDate` -> `oxLinkExp`
+- `Object` -> `Obj` \
+  Example: `oxAuthRequestObjectEncryptionAlg` -> `reqObjEncrAlg`
   
 
