@@ -34,4 +34,7 @@ We use `_` as marker since luckily it's not used in current schema:
   Example: `oxAuthSkipAuthorization` -> `skipAuthz`
 - `Encrypted` -> `Encr`
   Example: `oxAuthUserInfoEncryptedResponseAlg` -> `_uInfoEncrRespAlg`
+- `ExpirationDate` -> `Exp` \
+  Example: `oxLinkExpirationDate` -> `oxLinkExp`
+  
 
