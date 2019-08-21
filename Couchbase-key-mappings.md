@@ -36,9 +36,15 @@ We use `_` as marker since luckily it's not used in current schema:
   Example: `oxAuthSkipAuthorization` -> `skipAuthz`
 - `Encrypted` -> `Encr`
   Example: `oxAuthUserInfoEncryptedResponseAlg` -> `_uInfoEncrRespAlg`
+- `Signing` -> `Sig` \
+  Example:  `oxAuthTokenEndpointAuthSigningAlg` -> `TokEndpointAuthSigAlg` 
 - `ExpirationDate` -> `Exp` \
   Example: `oxLinkExpirationDate` -> `oxLinkExp`
 - `Object` -> `Obj` \
   Example: `oxAuthRequestObjectEncryptionAlg` -> `reqObjEncrAlg`
+- `Token` -> `Tok` (it's not super nice but we use it a lot so we need to cut it but still need to read it clearly) \
+  Example `oxAuthTokenType` -> `Tok_t`, `oxAuthTokenEndpointAuthSigningAlg` -> `TokEndpointAuthSigAlg`
+  
+  
   
 
