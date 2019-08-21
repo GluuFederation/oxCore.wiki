@@ -17,7 +17,8 @@ We use `_` as marker since luckily it's not used in current schema:
 ### Shortcuts with markers
 - `Group` -> `_g` \
   Example: `gluuGroupVisibility` -> `_gVisibility`
-- `Client` -> `_c` 
+- `Client` -> `_c` \
+  Example: `oxAuthTrustedClient` -> `trusted_c`
 - `Type` -> `_t` (we have a lot of `Type`, so keep it 2 chars shorter seems to worth it) \
   Example `oxAuthSubjectType` -> `subject_t`
 - `User` -> `_u` \
