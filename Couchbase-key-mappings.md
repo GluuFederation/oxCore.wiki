@@ -27,6 +27,8 @@ We use `_` as marker since luckily it's not used in current schema:
   Example : `oxAuthDefaultAcrValues` -> `_dAcrValues`
 
 ### Shortcuts without markers
+- `Configuration` -> `Conf` \
+  Example: `oxSmtpConfiguration` -> `smptConf`
 - `Request` -> `Req`
 - `Response` -> `Resp` \
   Example: `oxAuthUserInfoEncryptedResponseAlg` -> `_uInfoEncrRespAlg`
