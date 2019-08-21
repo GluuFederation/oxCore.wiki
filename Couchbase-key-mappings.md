@@ -7,9 +7,9 @@
 We use `_` as marker since luckily it's not used in current schema:
 
 ### Drop prefix
-- `gluu` -> `` \\
+- `gluu` -> ` ` \
   Example: `gluuAttributeType` -> `attr_t`
-- `oxAuth` -> `` \\
+- `oxAuth` -> ` ` \
   Example: `oxAuthAppType` -> `app_t`, `oxAuthLogoutSessionRequired` -> `logoutSessionRequired`
 
 
