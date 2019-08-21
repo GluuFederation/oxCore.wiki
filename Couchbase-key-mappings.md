@@ -13,7 +13,7 @@ We use `_` as marker since luckily it's not used in current schema:
   Example: `oxAuthAppType` -> `app_t`, `oxAuthLogoutSessionRequired` -> `logoutSessionRequired`
 - `ox` -> ` ` \ 
   Example `oxIconUrl` -> `iconUrl`
-- `oxTrust` -> ` ` \ 
+- `oxTrust` -> ` ` 
 
 ### Shortcuts with markers
 - `Group` -> `_g` \
