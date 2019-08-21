@@ -11,7 +11,8 @@ We use `_` as marker since luckily it's not used in current schema:
   Example: `gluuAttributeType` -> `attr_t`
 - `oxAuth` -> ` ` \
   Example: `oxAuthAppType` -> `app_t`, `oxAuthLogoutSessionRequired` -> `logoutSessionRequired`
-
+- `ox` -> ` ` \ 
+  Example `oxIconUrl` -> `iconUrl`
 
 ### Shortcuts with markers
 - `Group` -> `_g` \
@@ -19,13 +20,18 @@ We use `_` as marker since luckily it's not used in current schema:
 - `Client` -> `_c` 
 - `Type` -> `_t` (we have a lot of `Type`, so keep it 2 chars shorter seems to worth it) \
   Example `oxAuthSubjectType` -> `subject_t`
+- `User` -> `_u` \
+  Example `oxAuthUserId` -> `_uId`, `oxAuthUserDN` -> `_uDN`
 
 ### Shortcuts without markers
 - `Request` -> `Req`
-- `Response` -> `Resp`
+- `Response` -> `Resp` \
+  Example: `oxAuthUserInfoEncryptedResponseAlg` -> `_uInfoEncrRespAlg`
 - `Attribute` -> `Attr`
 - `Authentication` -> `Authn` \
-  Example: `oxAuthAuthenticationTime` -> `authnTime`
+  Example: `oxAuthAuthenticationTime` -> `authnTime`, `oxIDPAuthentication` -> `IDPAuthn`
 - `Authorization` -> `Authz` \
   Example: `oxAuthSkipAuthorization` -> `skipAuthz`
+- `Encrypted` -> `Encr`
+  Example: `oxAuthUserInfoEncryptedResponseAlg` -> `_uInfoEncrRespAlg`
 
