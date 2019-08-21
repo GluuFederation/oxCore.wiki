@@ -7,16 +7,15 @@
 We use `_` as marker since luckily it's not used in current schema:
 
 ### Drop prefix
-- `gluu` -> ``
+- `gluu` -> `` \\
   Example: `gluuAttributeType` -> `attr_t`
-- `oxAuth` -> ``
-  Example`oxAuthAppType` -> `app_t`
+- `oxAuth` -> `` \\
+  Example: `oxAuthAppType` -> `app_t`, `oxAuthLogoutSessionRequired` -> `logoutSessionRequired`
+
 
 ### Shortcuts with markers
 - `Group` -> `_g`
-- `Type` -> `_t` (we have a lot of `Type`, so keep it 2 chars shorter seems to worth it)
-  Examples
-  - `oxAuthLogoutSessionRequired` -> `logoutSessionRequired`
+- `Type` -> `_t` (we have a lot of `Type`, so keep it 2 chars shorter seems to worth it) \\
 
 ### Shortcuts without markers
 - `Request` -> `Req`
