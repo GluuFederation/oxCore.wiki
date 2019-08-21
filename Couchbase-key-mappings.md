@@ -6,8 +6,10 @@
 ### Dynamic rules:
 We use `_` as marker since luckily it's not used in current schema:
 - `oxAuth` -> ``
+  - `oxAuthAppType` -> `app_t`
+- `Type` -> `_t` (we have a lot of `Type`, so keep it 2 chars shorter seems to worth it)
   Examples
-  - `oxAuthAppType` -> `appType`
   - `oxAuthLogoutSessionRequired` -> `logoutSessionRequired`
-- `Request` -> `_req`
-- `Response` -> `_resp`
+- `Request` -> `Req`
+- `Response` -> `Resp`
+- `Attribute` -> `Attr`
