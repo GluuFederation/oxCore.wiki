@@ -25,3 +25,6 @@ We use `_` as marker since luckily it's not used in current schema:
 - `Attribute` -> `Attr`
 - `Authentication` -> `Authn` \
   Example: `oxAuthAuthenticationTime` -> `authnTime`
+- `Authorization` -> `Authz` \
+  Example: `oxAuthSkipAuthorization` -> `skipAuthz`
+
