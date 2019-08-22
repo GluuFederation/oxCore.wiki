@@ -49,7 +49,7 @@ We use `_` as marker since luckily it's not used in current schema:
 - `Object` -> `Obj` \
   Example: `oxAuthRequestObjectEncryptionAlg` -> `reqObjEncrAlg`
 - `Token` -> `Tok` (it's not super nice but we use it a lot so we need to cut it but still need to read it clearly) \
-  Example `oxAuthTokenType` -> `Tok_t`, `oxAuthTokenEndpointAuthSigningAlg` -> `TokEndpointAuthSigAlg`
+  Example `oxAuthTokenType` -> `tok_t`, `oxAuthTokenEndpointAuthSigningAlg` -> `tokEndpointAuthSigAlg`
   
   
   
