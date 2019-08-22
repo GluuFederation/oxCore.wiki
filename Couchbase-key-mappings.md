@@ -29,7 +29,7 @@ We use `_` as marker since luckily it's not used in current schema:
 
 ### Shortcuts without markers
 - `Configuration` -> `Conf` \
-  Example: `oxSmtpConfiguration` -> `smptConf`
+  Example: `oxSmtpConfiguration` -> `smtpConf`
 - `Application` -> `App` \ 
   Example : `oxTrustConfApplication` -> `confApp`
 - `Request` -> `Req`
