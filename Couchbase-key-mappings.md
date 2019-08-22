@@ -40,7 +40,7 @@ We use `_` as marker since luckily it's not used in current schema:
   Example: `oxAuthAuthenticationTime` -> `authnTime`, `oxIDPAuthentication` -> `iDPAuthn`
 - `Authorization` -> `Authz` \
   Example: `oxAuthSkipAuthorization` -> `skipAuthz`
-- `Encrypted` -> `Encr`
+- `Encrypted` -> `Enc`
   Example: `oxAuthUserInfoEncryptedResponseAlg` -> `_uInfoEncrRespAlg`
 - `Signing` -> `Sig` \
   Example:  `oxAuthTokenEndpointAuthSigningAlg` -> `tokEndpointAuthSigAlg` 
